@@ -1,0 +1,107 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f1f1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  text-align: center;
+  padding: 25px;
+  border-radius: 1.5rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: rgb(255, 145, 0);
+}
+
+h2 {
+  font-size: 24px;
+  color: rgb(71, 163, 167);
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+button {
+  font-size: 3rem;
+  width: 5rem;
+  height: 5rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+#rock {
+  background: #ef4444;
+}
+
+#rock:hover {
+  background: #dc2626;
+}
+
+#paper {
+  background: #3b82f6;
+}
+#paper:hover {
+  background: #2563eb;
+}
+
+#scissors {
+  background: #22c55e;
+}
+
+#scissors:hover {
+  background: #16a34a;
+}
+
+#result {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.drow,
+.scores {
+  font-size: 1.2rem;
+}
+
+.drow {
+  margin-bottom: 10px;
+}
+
+#draw-score,
+#user-score,
+#computer-score {
+  font-weight: bold;
+}
+
+#draw-score {
+  color: rgb(255, 174, 0);
+}
+
+#user-score {
+  color: #22c55e;
+}
+
+#computer-score {
+  color: #ef4444;
+}
