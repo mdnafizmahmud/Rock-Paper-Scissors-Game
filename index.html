@@ -12,14 +12,17 @@
       <h1>Rock Paper Scissors Game</h1>
       <h2>Make your move!</h2>
       <div class="buttons">
-        <button id="rock">&#x1F44A;</button>
-        <button id="paper">&#x1f590;</button>
-        <button id="scissors">&#x270c;</button>
+        <button id="rock">&#x1F44A; <span>Rock</span></button>
+        <button id="paper">&#x1f590; <span>Paper</span></button>
+        <button id="scissors">&#x270c; <span>Scissors</span></button>
       </div>
       <p id="result">You have chosen none of these.</p>
+      <p class="remaining-attempts">
+        Remainnig attempts: <span class="remaining-number">10</span>
+      </p>
       <p class="drow">Draw score: <span id="draw-score">0</span></p>
       <p class="scores">
-        Your score: <span id="user-score">0</span> Computer score:
+        Win score: <span id="user-score">0</span> Lost score:
         <span id="computer-score">0</span>
       </p>
     </div>

@@ -45,10 +45,23 @@ h2 {
 button {
   font-size: 3rem;
   width: 5rem;
-  height: 5rem;
+  height: 6rem;
   border: none;
   cursor: pointer;
   border-radius: 5px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+button span {
+  font-size: 1rem;
+  color: rgb(240, 240, 240);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  margin-top: 0.2rem;
 }
 
 #rock {
@@ -62,6 +75,7 @@ button {
 #paper {
   background: #3b82f6;
 }
+
 #paper:hover {
   background: #2563eb;
 }
@@ -75,10 +89,15 @@ button {
 }
 
 #result {
-  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.remaining-attempts {
   margin-bottom: 1rem;
 }
 
+#result,
+.remaining-attempts,
 .drow,
 .scores {
   font-size: 1.2rem;
